@@ -1,0 +1,15 @@
+# Project place file
+/HORROR_MANSION.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+/node_modules
+/out
+/include
+*.tsbuildinfo
+flamework.build
+pnpm-lock.yaml

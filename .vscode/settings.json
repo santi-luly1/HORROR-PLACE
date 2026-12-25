@@ -1,0 +1,62 @@
+{
+	"files.autoSave": "afterDelay",
+	"files.autoSaveDelay": 2500,
+	"files.eol": "\n",
+
+	"[typescript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode",
+		"editor.formatOnSave": true
+	},
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "dbaeumer.vscode-eslint",
+		"editor.formatOnSave": true
+	},
+
+	"eslint.run": "onType",
+	"eslint.format.enable": true,
+	"eslint.enable": true,
+	"eslint.codeAction.showDocumentation": {
+		"enable": true
+	},
+	"eslint.codeAction.disableRuleComment": {
+		"enable": true,
+		"location": "sameLine"
+	},
+
+	"js/ts.tsdk.path": "node_modules/typescript/lib",
+
+	"editor.fontFamily": "'JetBrains Mono', 'Fira Code', monospace",
+	"editor.fontLigatures": true,
+	"editor.bracketPairColorization.enabled": true,
+	"editor.guides.bracketPairs": "active",
+	"editor.semanticHighlighting.enabled": true,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.formatOnSave": true,
+
+	"path-intellisense.showHiddenFiles": true,
+
+	"terminal.integrated.defaultProfile.linux": "bash",
+
+	"explorer.confirmDragAndDrop": false,
+	"explorer.confirmDelete": false,
+	"explorer.excludeGitIgnore": true,
+
+	"workbench.tree.indent": 24,
+	"workbench.iconTheme": "charmed-soft",
+	"workbench.colorTheme": "Oranji",
+
+	"git.autofetch": true,
+	"git.enableSmartCommit": true,
+
+	"chat.disableAIFeatures": true,
+
+	"npm.packageManager": "pnpm",
+
+	"[jsonc]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode",
+		"editor.formatOnSave": true
+	}
+}
