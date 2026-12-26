@@ -34,7 +34,6 @@
 		"@rbxts/abbreviate": "^3.0.5",
 		"@rbxts/beacon": "^2.1.1",
 		"@rbxts/cmdr": "^1.12.1",
-		"@rbxts/fusion": "^0.2.0",
 		"@rbxts/loader": "^2.1.1",
 		"@rbxts/logger": "^1.0.2",
 		"@rbxts/maid": "^1.1.0",

@@ -4,7 +4,7 @@ import { warn } from "@rbxts/logger";
 
 import KillerServiceClass from "server/services/KillerService";
 import RoundServiceClass from "server/services/RoundService";
-import CmdrConfig from "server/services/CmdrServer/config";
+import CmdrConfig from "shared/CmdrConfig";
 
 export = (context: CommandContext, name: string) => {
 	const KillerService = Dependency<KillerServiceClass>();

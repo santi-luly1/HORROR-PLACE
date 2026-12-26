@@ -3,7 +3,7 @@ import { Dependency } from "@flamework/core";
 
 import PlayerDataServiceClass from "server/services/PlayerDataService";
 import type { ValidStats } from "server/services/PlayerDataService/types";
-import CmdrConfig from "server/services/CmdrServer/config";
+import CmdrConfig from "shared/CmdrConfig";
 
 export = (context: CommandContext, player: Player, stat: ValidStats, ammount: number) => {
 	const PlayerDataService = Dependency<PlayerDataServiceClass>();

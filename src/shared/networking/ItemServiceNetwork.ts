@@ -16,7 +16,7 @@ import type { ItemData } from "server/services/ItemService/types";
 
 export = Net.CreateDefinitions({
 	PurchaseItem: Definitions.ServerAsyncFunction<(itemName: string) => string>(),
-	GetAvailableItems: Definitions.ServerAsyncFunction<() => string[]>(),
+	GetAvailableItems: Definitions.ServerAsyncFunction<() => ItemData[]>(),
 	GetItemData: Definitions.ServerAsyncFunction<(itemName: string) => ItemData | undefined>(),
 	ItemGranted: Definitions.ServerToClientEvent<[item: Tool]>(),
 });

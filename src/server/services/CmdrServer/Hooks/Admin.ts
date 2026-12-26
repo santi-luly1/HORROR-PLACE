@@ -1,5 +1,5 @@
 import { Registry } from "@rbxts/cmdr";
-import CmdrConfig from "server/services/CmdrServer/config";
+import CmdrConfig from "shared/CmdrConfig";
 
 const group = "Admin";
 

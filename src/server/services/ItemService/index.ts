@@ -330,12 +330,15 @@ export default class ItemServiceClass implements OnInit, OnStart {
 		return this.getItemData(itemName) !== undefined;
 	}
 
-	public GetAvailableItems(): string[] {
-		const names: string[] = [];
-		if (!this.ItemsFolder) return names;
+	public GetAvailableItems(): Types.ItemData[] {
+		const items: Types.ItemData[] = [];
+		if (!this.ItemsFolder) return items;
 
-		for (const item of this.ItemsFolder.GetChildren()) names.push(item.Name);
-
-		return names;
+		for (const item of this.ItemsFolder.GetChildren()) {
+			const itemData = this.getItemData(item.Name);
+			if (itemData === undefined) continue;
+			items.push(itemData);
+		}
+		return items;
 	}
 }
